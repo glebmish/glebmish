@@ -10,6 +10,9 @@ and engineering.
 
 ## Tools for the agentic dev workflow
 
+- **[limn](https://github.com/glebmish/limn)** — agentic review of your local
+  git branch before you open a PR. A macOS app that turns the diff into a guided,
+  AI-narrated review you comment on, then sends back as branch edits (Claude or Codex).
 - **[claude-code-replay](https://github.com/glebmish/claude-code-replay)** —
   replay Claude Code session logs (`*.jsonl`) to reconstruct lost project files 
   and commit history. A recovery tool for when a destructive command wipes the git tree.
